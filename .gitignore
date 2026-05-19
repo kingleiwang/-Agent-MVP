@@ -1,0 +1,8 @@
+.next/
+node_modules/
+.env.local
+.npmrc
+data/
+*.tsbuildinfo
+notes/**/*.md
+!notes/inbox.md
